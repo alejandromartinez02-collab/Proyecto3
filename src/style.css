@@ -47,6 +47,7 @@ body{
   border-radius: 50%;
   margin: 0 auto;
   margin-bottom: 1.5rem;
+  box-shadow: 10px -5px #49a6e9;
 }
 
 
@@ -58,7 +59,7 @@ body{
   position: relative;
 }
 
-/* El Icono de Comillas (usando la clase .icono-comillas) */
+
 .icono{
   position: absolute;
   top: 0;
@@ -74,7 +75,7 @@ body{
   place-items: center;
 }
 
-/* Textos de la Reseña */
+
 #autor{
   margin-bottom: 0.25rem;
   text-transform: capitalize;
@@ -91,7 +92,7 @@ body{
   color: #617d98;
   margin-bottom: 1rem;
 }
-/* Contenedor de las Flechas */
+
 .contenedor-botones {
   width: 100%;
   display: flex;
@@ -100,7 +101,7 @@ body{
   margin-bottom: 1rem;
 }
 
-/* Estilos Base de los Botones de Flecha */
+
 .boton-anterior,
 .boton-siguiente {
   color: #49a6e9;
@@ -111,7 +112,6 @@ body{
   transition: all 0.3s linear;
 }
 
-/* Botón Aleatorio */
 .boton-aleatorio {
   background: #c5e6f5;
   color: #49a6e9;
