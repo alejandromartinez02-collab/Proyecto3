@@ -1,0 +1,126 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #c5e6f5;
+  color: #1a202c;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem
+}
+.contenedor{
+ width: 90vw;
+ max-width: 620px;
+}
+.titulo{
+  text-align: center;
+  margin-bottom: 3rem;
+}
+.subrayado{
+  width: 5rem;
+  height: 0.25rem;
+  background: #49a6e9;
+  margin-left: auto;
+  margin-right: auto;
+
+}
+
+
+.review{
+  background: white;
+  padding: 1.5rem 2rem;
+  border-radius: 8px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+
+.contenedor-imagen{
+  position: relative;
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  margin: 0 auto;
+  margin-bottom: 1.5rem;
+}
+
+
+#imagen-persona{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  position: relative;
+}
+
+/* El Icono de Comillas (usando la clase .icono-comillas) */
+.icono{
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #49a6e9;
+  color: white;
+  font-size: 1.5rem;
+  font-weight: bold;
+  display: grid;
+  place-items: center;
+}
+
+/* Textos de la Reseña */
+#autor{
+  margin-bottom: 0.25rem;
+  text-transform: capitalize;
+}
+
+#trabajo{
+  text-transform: capitalize;
+  color: #49a6e9;
+  font-size: 0.9rem;
+  margin-bottom: 0.75rem;
+}
+
+#info{
+  color: #617d98;
+  margin-bottom: 1rem;
+}
+/* Contenedor de las Flechas */
+.contenedor-botones {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+/* Estilos Base de los Botones de Flecha */
+.boton-anterior,
+.boton-siguiente {
+  color: #49a6e9;
+  font-size: 1.7rem;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s linear;
+}
+
+/* Botón Aleatorio */
+.boton-aleatorio {
+  background: #c5e6f5;
+  color: #49a6e9;
+  padding: 0.25rem 0.5rem;
+  text-transform: capitalize;
+  border-radius: 5px;
+  border: 1px solid #49a6e9;
+  cursor: pointer;
+  transition: all 0.3s linear;
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+}
